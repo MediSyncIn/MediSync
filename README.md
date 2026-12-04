@@ -30,7 +30,7 @@ Traditionally, purchasing medicines requires visiting a physical pharmacy, check
 
 ### ⚙️ System & Admin Operations
 * **Automated Notifications:** Send automated email confirmations and real-time order status updates.
-* **Admin Dashboard:** Manage users, medicine inventory, pricing, orders, and analytical reports from a centralized control panel.
+* **Admin Dashboard:** Manage users, medicine inventory, pricing, orders, and analytical report from a centralized control panel.
 
 ---
 
